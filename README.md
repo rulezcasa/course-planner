@@ -103,7 +103,7 @@ course-planner/
 ├── planner.py        # Computes needed courses, rank validation, semester planning
 ├── utils.py          # Helper functions for term resolution, input reading etc
 ├── main.py           # CLI
-├── benchmark.py      # Test for runtime vs. theoretical complexity
+├── runtime_testing.py      # Test for runtime vs. theoretical complexity
 ├── demo/
 │   ├── app.py        # Streamlit visual demo
 │   └── requirements.txt
